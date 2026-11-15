@@ -11,7 +11,7 @@ X-WR-CALDESC:DHL Stadium fixtures plus the races, parades and CTICC confer
  d and the CBD.
 NAME:Cape Town Traffic Events
 X-WR-CALNAME:Cape Town Traffic Events
-LAST-MODIFIED:20261101T070728Z
+LAST-MODIFIED:20261115T073130Z
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 SOURCE;VALUE=URI:https://raw.githubusercontent.com/GiladAmar/GreenpointSta
  ndiumScraper/refs/heads/master/dhl_stadium.ics
@@ -748,15 +748,18 @@ BEGIN:VEVENT
 SUMMARY:DHL Stormers vs Lions
 DTSTART;TZID=Africa/Johannesburg:20261219T160000
 DTEND;TZID=Africa/Johannesburg:20261219T235959
-DTSTAMP:20261101T070728Z
+DTSTAMP:20261115T073130Z
 UID:2be90ca35615cef2@greenpoint-stadium-scraper
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:DHL Stadium
 DESCRIPTION:DHL Stormers take on the Lions in the Vodacom United Rugby Cha
- mpionship Tournament.
-LAST-MODIFIED:20261101T070728Z
+ mpionship Tournament.\n\nTicket Sales: https://www.ticketmaster.co.za/even
+ t/dhl-stormers-vs-lions%7C-business-lounge-tickets/994571208
+LAST-MODIFIED:20261115T073130Z
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+URL:https://www.ticketmaster.co.za/event/dhl-stormers-vs-lions%7C-business
+ -lounge-tickets/994571208
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:V&A Waterfront New Year's Eve
@@ -1312,6 +1315,23 @@ LOCATION:Cape Town CBD (City Hall\, District Six\, Bo-Kaap\, DHL Stadium)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.slaveroute.co.za/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FAME Week Africa
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20261115T073130Z
+UID:4e14c296a20ce53e@greenpoint-stadium-scraper
+SEQUENCE:0
+CATEGORIES:City Event
+DESCRIPTION:Creative-industries conference and exhibition at the CTICC (la
+ te October / early November). Congestion around the Foreshore and CBD.\n\n
+ More info: https://www.fameweekafrica.com/
+LAST-MODIFIED:20261115T073130Z
+LOCATION:CTICC\, Cape Town CBD
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.fameweekafrica.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:First Thursdays
