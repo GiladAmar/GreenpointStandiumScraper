@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T07:31:30.590197+00:00",
+  "generated_at": "2026-12-01T17:00:33.738315+00:00",
   "calendar": {
     "total": 86,
     "upcoming": 40,
@@ -13,7 +13,7 @@
     "fetch_cycle_tour": {
       "name": "Cape Town Cycle Tour",
       "source": "text",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-03-14",
       "end_date": "2027-03-14",
       "url": "https://www.capetowncycletour.com/"
@@ -29,7 +29,7 @@
     "fetch_ct_marathon": {
       "name": "Sanlam Cape Town Marathon",
       "source": "text",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-05-22",
       "end_date": "2027-05-23",
       "url": "https://www.capetownmarathon.com/"
@@ -37,7 +37,7 @@
     "fetch_cape_epic": {
       "name": "Absa Cape Epic",
       "source": "text",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-03-21",
       "end_date": "2027-03-28",
       "url": "https://www.epic-series.com/capeepic"
@@ -85,7 +85,7 @@
     "fetch_mining_indaba": {
       "name": "Investing in African Mining Indaba",
       "source": "title",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-02-08",
       "end_date": "2027-02-11",
       "url": "https://miningindaba.com/"
@@ -141,7 +141,7 @@
     "fetch_hoka_half_ct": {
       "name": "HOKA Half Cape Town",
       "source": "text",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-02-13",
       "end_date": "2027-02-13",
       "url": "https://hokahalf.co.za/"
@@ -173,7 +173,7 @@
     "fetch_africa_energy_indaba": {
       "name": "Africa Energy Indaba",
       "source": "text",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-03-02",
       "end_date": "2027-03-04",
       "url": "https://www.africaenergyindaba.com/"
@@ -181,7 +181,7 @@
     "fetch_enlit_africa": {
       "name": "Enlit Africa",
       "source": "text",
-      "last_live": "2026-11-15",
+      "last_live": "2026-12-01",
       "start_date": "2027-05-11",
       "end_date": "2027-05-13",
       "url": "https://wearevuka.com/energy/enlit-africa/"
